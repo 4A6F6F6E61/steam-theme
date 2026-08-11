@@ -1,18 +1,6 @@
-## Theme Template
+# Theme
 
-A theme template for Millennium providing a basic boilerplate to help get started. You'll need a decent understanding in CSS, and potentially some JavaScript depending on the use case.
-<br>
-
-## Prerequisites
-
-- **[Millennium](https://github.com/SteamClientHomebrew/Millennium)**
-
-## Setting up
-
-```ps1
-git clone --depth=1 https://github.com/SteamClientHomebrew/ThemeTemplate
-cd ThemeTemplate
-```
+My Steam Theme
 
 ## Using
 
