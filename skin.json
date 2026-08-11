@@ -1,14 +1,13 @@
 {
-    "name": "Theme-Template",
-    "author": "Millennium",
-    "description": "An example template theme.",
-
+    "name": "steam-theme",
+    "author": "4A6F6F6E61",
+    "description": "My custom Steam theme.",
     "discord_support": {
         "inviteCodeExcludingLink": "NcNMP6r2Cw"
     },
     "github": {
-        "owner": "SteamClientHomebrew",
-        "repo_name": "ThemeTemplate"
+        "owner": "4A6F6F6E61",
+        "repo_name": "steam-theme"
     },
     "header_image": "https://i.imgur.com/image_here.png",
     "splash_image": "https://i.imgur.com/image_here.png",
@@ -17,7 +16,6 @@
         "Template"
     ],
     "version": "1.0.0",
-
     "Steam-WebKit": "webkit.css",
     "UseDefaultPatches": true
 }
